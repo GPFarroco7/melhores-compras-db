@@ -93,8 +93,6 @@ A análise revelou concentração de 6 a 8 ocorrências na maioria dos dias, com
 
 ## 👥 Grupo Datateston
 
-## 👥 Grupo Datateston
-
 - Douglas da Silva Candido
 - Elias Antonio da Silva
 - Guilherme Prado Farroco
