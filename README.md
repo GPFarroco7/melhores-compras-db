@@ -93,10 +93,10 @@ A análise revelou concentração de 6 a 8 ocorrências na maioria dos dias, com
 
 ## 👥 Grupo Datateston
 
-| Nomes |
-|---|---|
-| Douglas da Silva Candido |
-| Elias Antonio da Silva |
-| Guilherme Prado Farroco |
-| Guilherme Santos Souza |
-| Marcus Vinicius Pionte Kosky |
+## 👥 Grupo Datateston
+
+- Douglas da Silva Candido
+- Elias Antonio da Silva
+- Guilherme Prado Farroco
+- Guilherme Santos Souza
+- Marcus Vinicius Pionte Kosky
